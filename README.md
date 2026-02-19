@@ -30,6 +30,12 @@ SQL was used to:
 The dashboard allows filtering by country and product type,
 while keeping the monthly revenue trend fixed for comparison.
 
+## Data Source
+Raw data was downloaded from Kaggle.
+
+This dataset is publicly available and used for learning and portfolio demonstration purposes: https://www.kaggle.com/datasets/saidaminsaidaxmadov/chocolate-sales
+
+
 ## Files
 - `/sql` – data transformation & analysis queries
 - `/excel` – exploratory analysis & validation
