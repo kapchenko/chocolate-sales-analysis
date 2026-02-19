@@ -5,6 +5,10 @@ This project analyzes chocolate sales data to uncover revenue drivers, product p
 and seasonal trends. The analysis was performed using SQL for data preparation,
 Excel for validation, and Tableau for interactive visualization.
 
+## Project Goal
+The goal of this project is to analyze chocolate sales data to identify key revenue drivers
+across countries and product categories, and to explore seasonal sales patterns.
+
 ## Tools Used
 - PostgreSQL (data cleaning & transformation)
 - Excel (exploratory analysis & data validation)
@@ -21,7 +25,6 @@ SQL was used to:
 ## Key Insights
 - Chocolate products are the primary revenue driver across all markets
 - Revenue shows clear seasonality, peaking in January and June, with a dip in April
-- Average price per box remains stable at around $105, supporting a premium positioning
 - Revenue distribution across countries is relatively balanced, with no single-market dependency
 
 ## Dashboard
