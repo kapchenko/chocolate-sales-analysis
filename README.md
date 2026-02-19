@@ -7,7 +7,7 @@ Excel for validation, and Tableau for interactive visualization.
 
 ## Tools Used
 - PostgreSQL (data cleaning & transformation)
-- Excel (data validation & pivot analysis)
+- Excel (exploratory analysis & data validation)
 - Tableau Public (interactive dashboard)
 
 ## Data Preparation
@@ -19,10 +19,10 @@ SQL was used to:
 - Categorize products by form
 
 ## Key Insights
-- Chocolate products generate the highest overall revenue
-- Revenue peaks in Jan & Jun, dip in Apr, indicating seasonality
-- Average price per box is ~$105
-- Country-level revenue distribution is relatively balanced
+- Chocolate products are the primary revenue driver across all markets
+- Revenue shows clear seasonality, peaking in January and June, with a dip in April
+- Average price per box remains stable at around $105, supporting a premium positioning
+- Revenue distribution across countries is relatively balanced, with no single-market dependency
 
 ## Dashboard
 🔗 Tableau Public link: https://public.tableau.com/views/chocolate_sales_dashboard/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link 
@@ -35,12 +35,11 @@ Raw data was downloaded from Kaggle.
 
 This dataset is publicly available and used for learning and portfolio demonstration purposes: https://www.kaggle.com/datasets/saidaminsaidaxmadov/chocolate-sales
 
-
 ## Files
 - `/sql` – data transformation & analysis queries
 - `/excel` – exploratory analysis & validation
 - `/tableau` – final dashboard
-- `/data` – raw and cleaned datasets
+- `/data` – raw dataset
 
 ## Author
 Polina Kapchenko
